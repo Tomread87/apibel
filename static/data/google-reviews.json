@@ -1,10 +1,10 @@
 {
   "source": "Google Places API (New)",
   "placeId": "ChIJWVfiXABzhkcRh_osv744VoU",
-  "fetchedAt": "2026-11-27T16:01:03Z",
-  "expiresAt": "2026-11-27T17:01:03Z",
+  "fetchedAt": "2026-11-28T14:57:19Z",
+  "expiresAt": "2026-11-28T15:57:19Z",
   "rating": 5,
-  "userRatingCount": 6,
+  "userRatingCount": 7,
   "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
   "attributions": [],
   "reviews": [
@@ -66,23 +66,23 @@
     },
     {
       "rating": 5,
-      "text": "This is possibly the best honey I have ever tasted. In addition, it is also bee friendly. Highly recommend!",
-      "textLanguageCode": "en",
-      "originalText": "This is possibly the best honey I have ever tasted. In addition, it is also bee friendly. Highly recommend!",
-      "originalLanguageCode": "en",
+      "text": "Miele al castagno buonissimo!!!",
+      "textLanguageCode": "it",
+      "originalText": "Miele al castagno buonissimo!!!",
+      "originalLanguageCode": "it",
       "translated": false,
-      "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT20wMWFtdDNiMDVqTm1oRlNVNW9ZV2hTUmpNM1lsRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+      "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5aGFGZEZObTF3ZGw4MmNpMUZkazQyU1VKUFFYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
       "authorAttribution": {
-        "displayName": "Tal Harris",
-        "uri": "https://www.google.com/maps/contrib/105185644319582809323/reviews",
-        "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjUAuLrJGu6N6zqZHCNuCYOJEM9NSPwhk1AusXAjhATSibxaQNAS=s128-c0x00000000-cc-rp-mo-ba3"
+        "displayName": "Remi Luisier",
+        "uri": "https://www.google.com/maps/contrib/116350800722414701146/reviews",
+        "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjWUMA3yr5BVhhwNxqtWMKFpUCVQ4uXJsOuqnhOUIZ4IuKR4MHrS=s128-c0x00000000-cc-rp-mo"
       }
     }
   ],
   "languages": {
     "it": {
       "rating": 5,
-      "userRatingCount": 6,
+      "userRatingCount": 7,
       "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "attributions": [],
       "reviews": [
@@ -144,23 +144,23 @@
         },
         {
           "rating": 5,
-          "text": "This is possibly the best honey I have ever tasted. In addition, it is also bee friendly. Highly recommend!",
-          "textLanguageCode": "en",
-          "originalText": "This is possibly the best honey I have ever tasted. In addition, it is also bee friendly. Highly recommend!",
-          "originalLanguageCode": "en",
+          "text": "Miele al castagno buonissimo!!!",
+          "textLanguageCode": "it",
+          "originalText": "Miele al castagno buonissimo!!!",
+          "originalLanguageCode": "it",
           "translated": false,
-          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT20wMWFtdDNiMDVqTm1oRlNVNW9ZV2hTUmpNM1lsRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5aGFGZEZObTF3ZGw4MmNpMUZkazQyU1VKUFFYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
           "authorAttribution": {
-            "displayName": "Tal Harris",
-            "uri": "https://www.google.com/maps/contrib/105185644319582809323/reviews",
-            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjUAuLrJGu6N6zqZHCNuCYOJEM9NSPwhk1AusXAjhATSibxaQNAS=s128-c0x00000000-cc-rp-mo-ba3"
+            "displayName": "Remi Luisier",
+            "uri": "https://www.google.com/maps/contrib/116350800722414701146/reviews",
+            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjWUMA3yr5BVhhwNxqtWMKFpUCVQ4uXJsOuqnhOUIZ4IuKR4MHrS=s128-c0x00000000-cc-rp-mo"
           }
         }
       ]
     },
     "en": {
       "rating": 5,
-      "userRatingCount": 6,
+      "userRatingCount": 7,
       "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "attributions": [],
       "reviews": [
@@ -238,7 +238,7 @@
     },
     "de": {
       "rating": 5,
-      "userRatingCount": 6,
+      "userRatingCount": 7,
       "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "attributions": [],
       "reviews": [
@@ -316,7 +316,7 @@
     },
     "fr": {
       "rating": 5,
-      "userRatingCount": 6,
+      "userRatingCount": 7,
       "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "attributions": [],
       "reviews": [
