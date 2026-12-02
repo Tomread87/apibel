@@ -1,10 +1,10 @@
 {
   "source": "Google Places API (New)",
   "placeId": "ChIJWVfiXABzhkcRh_osv744VoU",
-  "fetchedAt": "2026-11-30T18:10:59Z",
-  "expiresAt": "2026-11-30T19:10:59Z",
+  "fetchedAt": "2026-12-02T01:01:09Z",
+  "expiresAt": "2026-12-02T02:01:09Z",
   "rating": 5,
-  "userRatingCount": 7,
+  "userRatingCount": 9,
   "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
   "attributions": [],
   "reviews": [
@@ -66,23 +66,23 @@
     },
     {
       "rating": 5,
-      "text": "Miele al castagno buonissimo!!!",
+      "text": "Ho acquistato questo miele prodotto ad Invorio e la qualità è davvero eccezionale. Si sente subito che è un prodotto artigianale curato nei minimi dettagli e dal sapore autentico. È una vera eccellenza del nostro territorio che consiglio assolutamente a chi cerca un miele genuino e di altissimo livello.",
       "textLanguageCode": "it",
-      "originalText": "Miele al castagno buonissimo!!!",
+      "originalText": "Ho acquistato questo miele prodotto ad Invorio e la qualità è davvero eccezionale. Si sente subito che è un prodotto artigianale curato nei minimi dettagli e dal sapore autentico. È una vera eccellenza del nostro territorio che consiglio assolutamente a chi cerca un miele genuino e di altissimo livello.",
       "originalLanguageCode": "it",
       "translated": false,
-      "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5aGFGZEZObTF3ZGw4MmNpMUZkazQyU1VKUFFYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+      "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KSFMzSk5hbGhNWkVOS2N5MUdTMDQxUVY5emFGRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
       "authorAttribution": {
-        "displayName": "Remi Luisier",
-        "uri": "https://www.google.com/maps/contrib/116350800722414701146/reviews",
-        "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjWUMA3yr5BVhhwNxqtWMKFpUCVQ4uXJsOuqnhOUIZ4IuKR4MHrS=s128-c0x00000000-cc-rp-mo"
+        "displayName": "Kris Moneta",
+        "uri": "https://www.google.com/maps/contrib/100631014307459634303/reviews",
+        "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJ5H3kUikQ91ha2mIn7knGOqopfsQUBdULy19yix9TupofJ_C0=s128-c0x00000000-cc-rp-mo"
       }
     }
   ],
   "languages": {
     "it": {
       "rating": 5,
-      "userRatingCount": 7,
+      "userRatingCount": 9,
       "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "attributions": [],
       "reviews": [
@@ -144,23 +144,23 @@
         },
         {
           "rating": 5,
-          "text": "Miele al castagno buonissimo!!!",
+          "text": "Ho acquistato questo miele prodotto ad Invorio e la qualità è davvero eccezionale. Si sente subito che è un prodotto artigianale curato nei minimi dettagli e dal sapore autentico. È una vera eccellenza del nostro territorio che consiglio assolutamente a chi cerca un miele genuino e di altissimo livello.",
           "textLanguageCode": "it",
-          "originalText": "Miele al castagno buonissimo!!!",
+          "originalText": "Ho acquistato questo miele prodotto ad Invorio e la qualità è davvero eccezionale. Si sente subito che è un prodotto artigianale curato nei minimi dettagli e dal sapore autentico. È una vera eccellenza del nostro territorio che consiglio assolutamente a chi cerca un miele genuino e di altissimo livello.",
           "originalLanguageCode": "it",
           "translated": false,
-          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5aGFGZEZObTF3ZGw4MmNpMUZkazQyU1VKUFFYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KSFMzSk5hbGhNWkVOS2N5MUdTMDQxUVY5emFGRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
           "authorAttribution": {
-            "displayName": "Remi Luisier",
-            "uri": "https://www.google.com/maps/contrib/116350800722414701146/reviews",
-            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjWUMA3yr5BVhhwNxqtWMKFpUCVQ4uXJsOuqnhOUIZ4IuKR4MHrS=s128-c0x00000000-cc-rp-mo"
+            "displayName": "Kris Moneta",
+            "uri": "https://www.google.com/maps/contrib/100631014307459634303/reviews",
+            "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJ5H3kUikQ91ha2mIn7knGOqopfsQUBdULy19yix9TupofJ_C0=s128-c0x00000000-cc-rp-mo"
           }
         }
       ]
     },
     "en": {
       "rating": 5,
-      "userRatingCount": 7,
+      "userRatingCount": 9,
       "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "attributions": [],
       "reviews": [
@@ -238,7 +238,7 @@
     },
     "de": {
       "rating": 5,
-      "userRatingCount": 7,
+      "userRatingCount": 9,
       "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "attributions": [],
       "reviews": [
@@ -316,7 +316,7 @@
     },
     "fr": {
       "rating": 5,
-      "userRatingCount": 7,
+      "userRatingCount": 9,
       "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "attributions": [],
       "reviews": [
