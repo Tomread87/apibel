@@ -1,10 +1,10 @@
 {
   "source": "Google Places API (New)",
   "placeId": "ChIJWVfiXABzhkcRh_osv744VoU",
-  "fetchedAt": "2026-12-02T01:01:09Z",
-  "expiresAt": "2026-12-02T02:01:09Z",
+  "fetchedAt": "2026-12-03T06:06:13Z",
+  "expiresAt": "2026-12-03T07:06:13Z",
   "rating": 5,
-  "userRatingCount": 9,
+  "userRatingCount": 10,
   "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
   "attributions": [],
   "reviews": [
@@ -52,6 +52,20 @@
     },
     {
       "rating": 5,
+      "text": "Miele al castagno buonissimo!!!",
+      "textLanguageCode": "it",
+      "originalText": "Miele al castagno buonissimo!!!",
+      "originalLanguageCode": "it",
+      "translated": false,
+      "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5aGFGZEZObTF3ZGw4MmNpMUZkazQyU1VKUFFYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+      "authorAttribution": {
+        "displayName": "Remi Luisier",
+        "uri": "https://www.google.com/maps/contrib/116350800722414701146/reviews",
+        "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjWUMA3yr5BVhhwNxqtWMKFpUCVQ4uXJsOuqnhOUIZ4IuKR4MHrS=s128-c0x00000000-cc-rp-mo"
+      }
+    },
+    {
+      "rating": 5,
       "text": "Miele ECCEZIONALE!",
       "textLanguageCode": "it",
       "originalText": "Miele ECCEZIONALE!",
@@ -63,26 +77,12 @@
         "uri": "https://www.google.com/maps/contrib/100336240814772861561/reviews",
         "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjUpm3fCJ4XpvM0ZGvyCnYDC7m5Ax65F5t8JmyROezwGrcAm4drGfw=s128-c0x00000000-cc-rp-mo"
       }
-    },
-    {
-      "rating": 5,
-      "text": "Ho acquistato questo miele prodotto ad Invorio e la qualità è davvero eccezionale. Si sente subito che è un prodotto artigianale curato nei minimi dettagli e dal sapore autentico. È una vera eccellenza del nostro territorio che consiglio assolutamente a chi cerca un miele genuino e di altissimo livello.",
-      "textLanguageCode": "it",
-      "originalText": "Ho acquistato questo miele prodotto ad Invorio e la qualità è davvero eccezionale. Si sente subito che è un prodotto artigianale curato nei minimi dettagli e dal sapore autentico. È una vera eccellenza del nostro territorio che consiglio assolutamente a chi cerca un miele genuino e di altissimo livello.",
-      "originalLanguageCode": "it",
-      "translated": false,
-      "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KSFMzSk5hbGhNWkVOS2N5MUdTMDQxUVY5emFGRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
-      "authorAttribution": {
-        "displayName": "Kris Moneta",
-        "uri": "https://www.google.com/maps/contrib/100631014307459634303/reviews",
-        "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJ5H3kUikQ91ha2mIn7knGOqopfsQUBdULy19yix9TupofJ_C0=s128-c0x00000000-cc-rp-mo"
-      }
     }
   ],
   "languages": {
     "it": {
       "rating": 5,
-      "userRatingCount": 9,
+      "userRatingCount": 10,
       "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "attributions": [],
       "reviews": [
@@ -130,6 +130,20 @@
         },
         {
           "rating": 5,
+          "text": "Miele al castagno buonissimo!!!",
+          "textLanguageCode": "it",
+          "originalText": "Miele al castagno buonissimo!!!",
+          "originalLanguageCode": "it",
+          "translated": false,
+          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5aGFGZEZObTF3ZGw4MmNpMUZkazQyU1VKUFFYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+          "authorAttribution": {
+            "displayName": "Remi Luisier",
+            "uri": "https://www.google.com/maps/contrib/116350800722414701146/reviews",
+            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjWUMA3yr5BVhhwNxqtWMKFpUCVQ4uXJsOuqnhOUIZ4IuKR4MHrS=s128-c0x00000000-cc-rp-mo"
+          }
+        },
+        {
+          "rating": 5,
           "text": "Miele ECCEZIONALE!",
           "textLanguageCode": "it",
           "originalText": "Miele ECCEZIONALE!",
@@ -141,26 +155,12 @@
             "uri": "https://www.google.com/maps/contrib/100336240814772861561/reviews",
             "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjUpm3fCJ4XpvM0ZGvyCnYDC7m5Ax65F5t8JmyROezwGrcAm4drGfw=s128-c0x00000000-cc-rp-mo"
           }
-        },
-        {
-          "rating": 5,
-          "text": "Ho acquistato questo miele prodotto ad Invorio e la qualità è davvero eccezionale. Si sente subito che è un prodotto artigianale curato nei minimi dettagli e dal sapore autentico. È una vera eccellenza del nostro territorio che consiglio assolutamente a chi cerca un miele genuino e di altissimo livello.",
-          "textLanguageCode": "it",
-          "originalText": "Ho acquistato questo miele prodotto ad Invorio e la qualità è davvero eccezionale. Si sente subito che è un prodotto artigianale curato nei minimi dettagli e dal sapore autentico. È una vera eccellenza del nostro territorio che consiglio assolutamente a chi cerca un miele genuino e di altissimo livello.",
-          "originalLanguageCode": "it",
-          "translated": false,
-          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KSFMzSk5hbGhNWkVOS2N5MUdTMDQxUVY5emFGRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
-          "authorAttribution": {
-            "displayName": "Kris Moneta",
-            "uri": "https://www.google.com/maps/contrib/100631014307459634303/reviews",
-            "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJ5H3kUikQ91ha2mIn7knGOqopfsQUBdULy19yix9TupofJ_C0=s128-c0x00000000-cc-rp-mo"
-          }
         }
       ]
     },
     "en": {
       "rating": 5,
-      "userRatingCount": 9,
+      "userRatingCount": 10,
       "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "attributions": [],
       "reviews": [
@@ -238,7 +238,7 @@
     },
     "de": {
       "rating": 5,
-      "userRatingCount": 9,
+      "userRatingCount": 10,
       "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "attributions": [],
       "reviews": [
@@ -258,20 +258,6 @@
         },
         {
           "rating": 5,
-          "text": "Das ist womöglich der beste Honig, den ich je probiert habe. Außerdem ist er bienenfreundlich. Absolut empfehlenswert!",
-          "textLanguageCode": "de",
-          "originalText": "This is possibly the best honey I have ever tasted. In addition, it is also bee friendly. Highly recommend!",
-          "originalLanguageCode": "en",
-          "translated": true,
-          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT20wMWFtdDNiMDVqTm1oRlNVNW9ZV2hTUmpNM1lsRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
-          "authorAttribution": {
-            "displayName": "Tal Harris",
-            "uri": "https://www.google.com/maps/contrib/105185644319582809323/reviews",
-            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjUAuLrJGu6N6zqZHCNuCYOJEM9NSPwhk1AusXAjhATSibxaQNAS=s128-c0x00000000-cc-rp-mo-ba3"
-          }
-        },
-        {
-          "rating": 5,
           "text": "Kaltgepresster Honig, um all seine wertvollen Eigenschaften zu bewahren. Kastanienhonig hat einen leicht bitteren Nachgeschmack, der ihn von anderen Honigsorten unterscheidet. Pur ein Genuss. Morgens mit gehackten Haselnüssen bestreut und auf Toast gestrichen, ist er ein hervorragendes Frühstück.\n\nRita Pirovano",
           "textLanguageCode": "de",
           "originalText": "Miele estratto a freddo  per mantenere tutte le proprietà. Il castagno ha un retrogusto amarognolo che lo differenzia dagli altri. Ottimo in purezza. Al mattino, su pane tostato e spolverata di granella di nocciole  diventa un ottima colazione.\nRita Pirovano",
@@ -282,6 +268,20 @@
             "displayName": "rita pirovano",
             "uri": "https://www.google.com/maps/contrib/117729465865107160629/reviews",
             "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjV5LPRJWybzcUT2Kd7gesjOopYr8CkEzpgbB1j8SzVNt_3tTeY=s128-c0x00000000-cc-rp-mo"
+          }
+        },
+        {
+          "rating": 5,
+          "text": "Das ist womöglich der beste Honig, den ich je probiert habe. Außerdem ist er bienenfreundlich. Absolut empfehlenswert!",
+          "textLanguageCode": "de",
+          "originalText": "This is possibly the best honey I have ever tasted. In addition, it is also bee friendly. Highly recommend!",
+          "originalLanguageCode": "en",
+          "translated": true,
+          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT20wMWFtdDNiMDVqTm1oRlNVNW9ZV2hTUmpNM1lsRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+          "authorAttribution": {
+            "displayName": "Tal Harris",
+            "uri": "https://www.google.com/maps/contrib/105185644319582809323/reviews",
+            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjUAuLrJGu6N6zqZHCNuCYOJEM9NSPwhk1AusXAjhATSibxaQNAS=s128-c0x00000000-cc-rp-mo-ba3"
           }
         },
         {
@@ -300,23 +300,23 @@
         },
         {
           "rating": 5,
-          "text": "AUSSERGEWÖHNLICHER Honig!",
+          "text": "Köstlicher Kastanienhonig!!!",
           "textLanguageCode": "de",
-          "originalText": "Miele ECCEZIONALE!",
+          "originalText": "Miele al castagno buonissimo!!!",
           "originalLanguageCode": "it",
           "translated": true,
-          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xWV1IxbHdXVFZRVERsRFpVZHZTbEo2YTNCcVEzYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5aGFGZEZObTF3ZGw4MmNpMUZkazQyU1VKUFFYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
           "authorAttribution": {
-            "displayName": "MARINA MARCORA",
-            "uri": "https://www.google.com/maps/contrib/100336240814772861561/reviews",
-            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjUpm3fCJ4XpvM0ZGvyCnYDC7m5Ax65F5t8JmyROezwGrcAm4drGfw=s128-c0x00000000-cc-rp-mo"
+            "displayName": "Remi Luisier",
+            "uri": "https://www.google.com/maps/contrib/116350800722414701146/reviews",
+            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjWUMA3yr5BVhhwNxqtWMKFpUCVQ4uXJsOuqnhOUIZ4IuKR4MHrS=s128-c0x00000000-cc-rp-mo"
           }
         }
       ]
     },
     "fr": {
       "rating": 5,
-      "userRatingCount": 9,
+      "userRatingCount": 10,
       "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "attributions": [],
       "reviews": [
@@ -336,20 +336,6 @@
         },
         {
           "rating": 5,
-          "text": "C'est sans doute le meilleur miel que j'aie jamais goûté. De plus, il est respectueux des abeilles. Je le recommande vivement !",
-          "textLanguageCode": "fr",
-          "originalText": "This is possibly the best honey I have ever tasted. In addition, it is also bee friendly. Highly recommend!",
-          "originalLanguageCode": "en",
-          "translated": true,
-          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT20wMWFtdDNiMDVqTm1oRlNVNW9ZV2hTUmpNM1lsRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
-          "authorAttribution": {
-            "displayName": "Tal Harris",
-            "uri": "https://www.google.com/maps/contrib/105185644319582809323/reviews",
-            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjUAuLrJGu6N6zqZHCNuCYOJEM9NSPwhk1AusXAjhATSibxaQNAS=s128-c0x00000000-cc-rp-mo-ba3"
-          }
-        },
-        {
-          "rating": 5,
           "text": "Miel pressé à froid pour préserver toutes ses propriétés. Le miel de châtaignier possède une légère amertume qui le distingue des autres miels. Excellent nature. Le matin, parsemé de noisettes concassées et étalé sur une tranche de pain grillé, il constitue un excellent petit-déjeuner.\n\nRita Pirovano",
           "textLanguageCode": "fr",
           "originalText": "Miele estratto a freddo  per mantenere tutte le proprietà. Il castagno ha un retrogusto amarognolo che lo differenzia dagli altri. Ottimo in purezza. Al mattino, su pane tostato e spolverata di granella di nocciole  diventa un ottima colazione.\nRita Pirovano",
@@ -360,6 +346,20 @@
             "displayName": "rita pirovano",
             "uri": "https://www.google.com/maps/contrib/117729465865107160629/reviews",
             "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjV5LPRJWybzcUT2Kd7gesjOopYr8CkEzpgbB1j8SzVNt_3tTeY=s128-c0x00000000-cc-rp-mo"
+          }
+        },
+        {
+          "rating": 5,
+          "text": "C'est sans doute le meilleur miel que j'aie jamais goûté. De plus, il est respectueux des abeilles. Je le recommande vivement !",
+          "textLanguageCode": "fr",
+          "originalText": "This is possibly the best honey I have ever tasted. In addition, it is also bee friendly. Highly recommend!",
+          "originalLanguageCode": "en",
+          "translated": true,
+          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT20wMWFtdDNiMDVqTm1oRlNVNW9ZV2hTUmpNM1lsRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+          "authorAttribution": {
+            "displayName": "Tal Harris",
+            "uri": "https://www.google.com/maps/contrib/105185644319582809323/reviews",
+            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjUAuLrJGu6N6zqZHCNuCYOJEM9NSPwhk1AusXAjhATSibxaQNAS=s128-c0x00000000-cc-rp-mo-ba3"
           }
         },
         {
@@ -378,16 +378,16 @@
         },
         {
           "rating": 5,
-          "text": "Miel EXCEPTIONNEL !",
+          "text": "Délicieux miel de châtaignier !!!",
           "textLanguageCode": "fr",
-          "originalText": "Miele ECCEZIONALE!",
+          "originalText": "Miele al castagno buonissimo!!!",
           "originalLanguageCode": "it",
           "translated": true,
-          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xWV1IxbHdXVFZRVERsRFpVZHZTbEo2YTNCcVEzYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5aGFGZEZObTF3ZGw4MmNpMUZkazQyU1VKUFFYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
           "authorAttribution": {
-            "displayName": "MARINA MARCORA",
-            "uri": "https://www.google.com/maps/contrib/100336240814772861561/reviews",
-            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjUpm3fCJ4XpvM0ZGvyCnYDC7m5Ax65F5t8JmyROezwGrcAm4drGfw=s128-c0x00000000-cc-rp-mo"
+            "displayName": "Remi Luisier",
+            "uri": "https://www.google.com/maps/contrib/116350800722414701146/reviews",
+            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjWUMA3yr5BVhhwNxqtWMKFpUCVQ4uXJsOuqnhOUIZ4IuKR4MHrS=s128-c0x00000000-cc-rp-mo"
           }
         }
       ]
