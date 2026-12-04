@@ -1,8 +1,8 @@
 {
   "source": "Google Places API (New)",
   "placeId": "ChIJWVfiXABzhkcRh_osv744VoU",
-  "fetchedAt": "2026-12-03T06:06:13Z",
-  "expiresAt": "2026-12-03T07:06:13Z",
+  "fetchedAt": "2026-12-04T14:14:28Z",
+  "expiresAt": "2026-12-04T15:14:28Z",
   "rating": 5,
   "userRatingCount": 10,
   "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -300,16 +300,16 @@
         },
         {
           "rating": 5,
-          "text": "Köstlicher Kastanienhonig!!!",
+          "text": "AUSSERGEWÖHNLICHER Honig!",
           "textLanguageCode": "de",
-          "originalText": "Miele al castagno buonissimo!!!",
+          "originalText": "Miele ECCEZIONALE!",
           "originalLanguageCode": "it",
           "translated": true,
-          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5aGFGZEZObTF3ZGw4MmNpMUZkazQyU1VKUFFYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xWV1IxbHdXVFZRVERsRFpVZHZTbEo2YTNCcVEzYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
           "authorAttribution": {
-            "displayName": "Remi Luisier",
-            "uri": "https://www.google.com/maps/contrib/116350800722414701146/reviews",
-            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjWUMA3yr5BVhhwNxqtWMKFpUCVQ4uXJsOuqnhOUIZ4IuKR4MHrS=s128-c0x00000000-cc-rp-mo"
+            "displayName": "MARINA MARCORA",
+            "uri": "https://www.google.com/maps/contrib/100336240814772861561/reviews",
+            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjUpm3fCJ4XpvM0ZGvyCnYDC7m5Ax65F5t8JmyROezwGrcAm4drGfw=s128-c0x00000000-cc-rp-mo"
           }
         }
       ]
@@ -378,16 +378,16 @@
         },
         {
           "rating": 5,
-          "text": "Délicieux miel de châtaignier !!!",
+          "text": "Miel EXCEPTIONNEL !",
           "textLanguageCode": "fr",
-          "originalText": "Miele al castagno buonissimo!!!",
+          "originalText": "Miele ECCEZIONALE!",
           "originalLanguageCode": "it",
           "translated": true,
-          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5aGFGZEZObTF3ZGw4MmNpMUZkazQyU1VKUFFYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xWV1IxbHdXVFZRVERsRFpVZHZTbEo2YTNCcVEzYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
           "authorAttribution": {
-            "displayName": "Remi Luisier",
-            "uri": "https://www.google.com/maps/contrib/116350800722414701146/reviews",
-            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjWUMA3yr5BVhhwNxqtWMKFpUCVQ4uXJsOuqnhOUIZ4IuKR4MHrS=s128-c0x00000000-cc-rp-mo"
+            "displayName": "MARINA MARCORA",
+            "uri": "https://www.google.com/maps/contrib/100336240814772861561/reviews",
+            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjUpm3fCJ4XpvM0ZGvyCnYDC7m5Ax65F5t8JmyROezwGrcAm4drGfw=s128-c0x00000000-cc-rp-mo"
           }
         }
       ]
