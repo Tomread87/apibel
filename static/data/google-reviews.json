@@ -1,8 +1,8 @@
 {
   "source": "Google Places API (New)",
   "placeId": "ChIJWVfiXABzhkcRh_osv744VoU",
-  "fetchedAt": "2026-12-06T15:06:59Z",
-  "expiresAt": "2026-12-06T16:06:59Z",
+  "fetchedAt": "2026-12-07T18:16:41Z",
+  "expiresAt": "2026-12-07T19:16:41Z",
   "rating": 5,
   "userRatingCount": 10,
   "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -194,6 +194,20 @@
         },
         {
           "rating": 5,
+          "text": "I purchased this honey produced in Invorio, and the quality is truly exceptional. You can immediately taste the artisanal quality of the product, meticulously crafted down to the smallest detail and with an authentic flavor. It's a true local specialty that I highly recommend to anyone looking for a genuine, top-quality honey.",
+          "textLanguageCode": "en",
+          "originalText": "Ho acquistato questo miele prodotto ad Invorio e la qualità è davvero eccezionale. Si sente subito che è un prodotto artigianale curato nei minimi dettagli e dal sapore autentico. È una vera eccellenza del nostro territorio che consiglio assolutamente a chi cerca un miele genuino e di altissimo livello.",
+          "originalLanguageCode": "it",
+          "translated": true,
+          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KSFMzSk5hbGhNWkVOS2N5MUdTMDQxUVY5emFGRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+          "authorAttribution": {
+            "displayName": "Kris Moneta",
+            "uri": "https://www.google.com/maps/contrib/100631014307459634303/reviews",
+            "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJ5H3kUikQ91ha2mIn7knGOqopfsQUBdULy19yix9TupofJ_C0=s128-c0x00000000-cc-rp-mo"
+          }
+        },
+        {
+          "rating": 5,
           "text": "Cold-pressed honey to preserve all its properties. Chestnut has a bitter aftertaste that sets it apart from other honeys. Excellent on its own. In the morning, sprinkled with chopped hazelnuts and spread on toast, it makes an excellent breakfast.\n\nRita Pirovano",
           "textLanguageCode": "en",
           "originalText": "Miele estratto a freddo  per mantenere tutte le proprietà. Il castagno ha un retrogusto amarognolo che lo differenzia dagli altri. Ottimo in purezza. Al mattino, su pane tostato e spolverata di granella di nocciole  diventa un ottima colazione.\nRita Pirovano",
@@ -219,20 +233,6 @@
             "uri": "https://www.google.com/maps/contrib/108198974732073821237/reviews",
             "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocIpMa3QmPlvhHPGh6qV3Icg8ZSMgZACDohA0a4D1bq7KxnELw=s128-c0x00000000-cc-rp-mo"
           }
-        },
-        {
-          "rating": 5,
-          "text": "Excellent product...the Castiglio is amazing!!! Keep it up! Well done!",
-          "textLanguageCode": "en",
-          "originalText": "Prodotto eccellente....il Castiglio da urlo!!! Continuate così! Bravi",
-          "originalLanguageCode": "it",
-          "translated": true,
-          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pKVWJtMUVMV2xSVjJ3NVEycG5RMjFtVFRoM2FYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
-          "authorAttribution": {
-            "displayName": "Giuseppe Roda",
-            "uri": "https://www.google.com/maps/contrib/100355670169513740548/reviews",
-            "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJGNq23K5mKDbmE3KnIug0vr7tAoGFQdCcrSO9Cu5KTnwYRjQ=s128-c0x00000000-cc-rp-mo"
-          }
         }
       ]
     },
@@ -242,6 +242,20 @@
       "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "attributions": [],
       "reviews": [
+        {
+          "rating": 5,
+          "text": "Ich habe diesen Honig aus Invorio gekauft, und seine Qualität ist wirklich außergewöhnlich. Man schmeckt sofort die handwerkliche Sorgfalt, mit der er bis ins kleinste Detail hergestellt wurde, und seinen authentischen Geschmack. Es ist eine echte regionale Spezialität, die ich jedem wärmstens empfehlen kann, der auf der Suche nach einem echten, hochwertigen Honig ist.",
+          "textLanguageCode": "de",
+          "originalText": "Ho acquistato questo miele prodotto ad Invorio e la qualità è davvero eccezionale. Si sente subito che è un prodotto artigianale curato nei minimi dettagli e dal sapore autentico. È una vera eccellenza del nostro territorio che consiglio assolutamente a chi cerca un miele genuino e di altissimo livello.",
+          "originalLanguageCode": "it",
+          "translated": true,
+          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KSFMzSk5hbGhNWkVOS2N5MUdTMDQxUVY5emFGRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+          "authorAttribution": {
+            "displayName": "Kris Moneta",
+            "uri": "https://www.google.com/maps/contrib/100631014307459634303/reviews",
+            "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJ5H3kUikQ91ha2mIn7knGOqopfsQUBdULy19yix9TupofJ_C0=s128-c0x00000000-cc-rp-mo"
+          }
+        },
         {
           "rating": 5,
           "text": "Kaltgepresster Honig, um all seine wertvollen Eigenschaften zu bewahren. Kastanienhonig hat einen leicht bitteren Nachgeschmack, der ihn von anderen Honigsorten unterscheidet. Pur ein Genuss. Morgens mit gehackten Haselnüssen bestreut und auf Toast gestrichen, ist er ein hervorragendes Frühstück.\n\nRita Pirovano",
@@ -297,20 +311,6 @@
             "uri": "https://www.google.com/maps/contrib/100355670169513740548/reviews",
             "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJGNq23K5mKDbmE3KnIug0vr7tAoGFQdCcrSO9Cu5KTnwYRjQ=s128-c0x00000000-cc-rp-mo"
           }
-        },
-        {
-          "rating": 5,
-          "text": "Köstlicher Kastanienhonig!!!",
-          "textLanguageCode": "de",
-          "originalText": "Miele al castagno buonissimo!!!",
-          "originalLanguageCode": "it",
-          "translated": true,
-          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5aGFGZEZObTF3ZGw4MmNpMUZkazQyU1VKUFFYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
-          "authorAttribution": {
-            "displayName": "Remi Luisier",
-            "uri": "https://www.google.com/maps/contrib/116350800722414701146/reviews",
-            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjWUMA3yr5BVhhwNxqtWMKFpUCVQ4uXJsOuqnhOUIZ4IuKR4MHrS=s128-c0x00000000-cc-rp-mo"
-          }
         }
       ]
     },
@@ -320,6 +320,20 @@
       "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "attributions": [],
       "reviews": [
+        {
+          "rating": 5,
+          "text": "J'ai acheté ce miel d'Invorio, et sa qualité est vraiment exceptionnelle. On perçoit immédiatement le caractère artisanal du produit, élaboré avec un soin méticuleux jusque dans les moindres détails, et son goût authentique. C'est une véritable spécialité locale que je recommande vivement à tous ceux qui recherchent un miel authentique et de grande qualité.",
+          "textLanguageCode": "fr",
+          "originalText": "Ho acquistato questo miele prodotto ad Invorio e la qualità è davvero eccezionale. Si sente subito che è un prodotto artigianale curato nei minimi dettagli e dal sapore autentico. È una vera eccellenza del nostro territorio che consiglio assolutamente a chi cerca un miele genuino e di altissimo livello.",
+          "originalLanguageCode": "it",
+          "translated": true,
+          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KSFMzSk5hbGhNWkVOS2N5MUdTMDQxUVY5emFGRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+          "authorAttribution": {
+            "displayName": "Kris Moneta",
+            "uri": "https://www.google.com/maps/contrib/100631014307459634303/reviews",
+            "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJ5H3kUikQ91ha2mIn7knGOqopfsQUBdULy19yix9TupofJ_C0=s128-c0x00000000-cc-rp-mo"
+          }
+        },
         {
           "rating": 5,
           "text": "Miel pressé à froid pour préserver toutes ses propriétés. Le miel de châtaignier possède une légère amertume qui le distingue des autres miels. Excellent nature. Le matin, parsemé de noisettes concassées et étalé sur une tranche de pain grillé, il constitue un excellent petit-déjeuner.\n\nRita Pirovano",
@@ -374,20 +388,6 @@
             "displayName": "Giuseppe Roda",
             "uri": "https://www.google.com/maps/contrib/100355670169513740548/reviews",
             "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJGNq23K5mKDbmE3KnIug0vr7tAoGFQdCcrSO9Cu5KTnwYRjQ=s128-c0x00000000-cc-rp-mo"
-          }
-        },
-        {
-          "rating": 5,
-          "text": "Délicieux miel de châtaignier !!!",
-          "textLanguageCode": "fr",
-          "originalText": "Miele al castagno buonissimo!!!",
-          "originalLanguageCode": "it",
-          "translated": true,
-          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5aGFGZEZObTF3ZGw4MmNpMUZkazQyU1VKUFFYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
-          "authorAttribution": {
-            "displayName": "Remi Luisier",
-            "uri": "https://www.google.com/maps/contrib/116350800722414701146/reviews",
-            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjWUMA3yr5BVhhwNxqtWMKFpUCVQ4uXJsOuqnhOUIZ4IuKR4MHrS=s128-c0x00000000-cc-rp-mo"
           }
         }
       ]
