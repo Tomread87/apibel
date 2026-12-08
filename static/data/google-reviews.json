@@ -1,13 +1,27 @@
 {
   "source": "Google Places API (New)",
   "placeId": "ChIJWVfiXABzhkcRh_osv744VoU",
-  "fetchedAt": "2026-12-07T18:16:41Z",
-  "expiresAt": "2026-12-07T19:16:41Z",
+  "fetchedAt": "2026-12-08T17:34:53Z",
+  "expiresAt": "2026-12-08T18:34:53Z",
   "rating": 5,
   "userRatingCount": 10,
   "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
   "attributions": [],
   "reviews": [
+    {
+      "rating": 5,
+      "text": "Ho acquistato questo miele prodotto ad Invorio e la qualità è davvero eccezionale. Si sente subito che è un prodotto artigianale curato nei minimi dettagli e dal sapore autentico. È una vera eccellenza del nostro territorio che consiglio assolutamente a chi cerca un miele genuino e di altissimo livello.",
+      "textLanguageCode": "it",
+      "originalText": "Ho acquistato questo miele prodotto ad Invorio e la qualità è davvero eccezionale. Si sente subito che è un prodotto artigianale curato nei minimi dettagli e dal sapore autentico. È una vera eccellenza del nostro territorio che consiglio assolutamente a chi cerca un miele genuino e di altissimo livello.",
+      "originalLanguageCode": "it",
+      "translated": false,
+      "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KSFMzSk5hbGhNWkVOS2N5MUdTMDQxUVY5emFGRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+      "authorAttribution": {
+        "displayName": "Kris Moneta",
+        "uri": "https://www.google.com/maps/contrib/100631014307459634303/reviews",
+        "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJ5H3kUikQ91ha2mIn7knGOqopfsQUBdULy19yix9TupofJ_C0=s128-c0x00000000-cc-rp-mo"
+      }
+    },
     {
       "rating": 5,
       "text": "Miele estratto a freddo  per mantenere tutte le proprietà. Il castagno ha un retrogusto amarognolo che lo differenzia dagli altri. Ottimo in purezza. Al mattino, su pane tostato e spolverata di granella di nocciole  diventa un ottima colazione.\nRita Pirovano",
@@ -63,20 +77,6 @@
         "uri": "https://www.google.com/maps/contrib/116350800722414701146/reviews",
         "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjWUMA3yr5BVhhwNxqtWMKFpUCVQ4uXJsOuqnhOUIZ4IuKR4MHrS=s128-c0x00000000-cc-rp-mo"
       }
-    },
-    {
-      "rating": 5,
-      "text": "Miele ECCEZIONALE!",
-      "textLanguageCode": "it",
-      "originalText": "Miele ECCEZIONALE!",
-      "originalLanguageCode": "it",
-      "translated": false,
-      "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xWV1IxbHdXVFZRVERsRFpVZHZTbEo2YTNCcVEzYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
-      "authorAttribution": {
-        "displayName": "MARINA MARCORA",
-        "uri": "https://www.google.com/maps/contrib/100336240814772861561/reviews",
-        "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjUpm3fCJ4XpvM0ZGvyCnYDC7m5Ax65F5t8JmyROezwGrcAm4drGfw=s128-c0x00000000-cc-rp-mo"
-      }
     }
   ],
   "languages": {
@@ -86,6 +86,20 @@
       "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
       "attributions": [],
       "reviews": [
+        {
+          "rating": 5,
+          "text": "Ho acquistato questo miele prodotto ad Invorio e la qualità è davvero eccezionale. Si sente subito che è un prodotto artigianale curato nei minimi dettagli e dal sapore autentico. È una vera eccellenza del nostro territorio che consiglio assolutamente a chi cerca un miele genuino e di altissimo livello.",
+          "textLanguageCode": "it",
+          "originalText": "Ho acquistato questo miele prodotto ad Invorio e la qualità è davvero eccezionale. Si sente subito che è un prodotto artigianale curato nei minimi dettagli e dal sapore autentico. È una vera eccellenza del nostro territorio che consiglio assolutamente a chi cerca un miele genuino e di altissimo livello.",
+          "originalLanguageCode": "it",
+          "translated": false,
+          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KSFMzSk5hbGhNWkVOS2N5MUdTMDQxUVY5emFGRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+          "authorAttribution": {
+            "displayName": "Kris Moneta",
+            "uri": "https://www.google.com/maps/contrib/100631014307459634303/reviews",
+            "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJ5H3kUikQ91ha2mIn7knGOqopfsQUBdULy19yix9TupofJ_C0=s128-c0x00000000-cc-rp-mo"
+          }
+        },
         {
           "rating": 5,
           "text": "Miele estratto a freddo  per mantenere tutte le proprietà. Il castagno ha un retrogusto amarognolo che lo differenzia dagli altri. Ottimo in purezza. Al mattino, su pane tostato e spolverata di granella di nocciole  diventa un ottima colazione.\nRita Pirovano",
@@ -140,20 +154,6 @@
             "displayName": "Remi Luisier",
             "uri": "https://www.google.com/maps/contrib/116350800722414701146/reviews",
             "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjWUMA3yr5BVhhwNxqtWMKFpUCVQ4uXJsOuqnhOUIZ4IuKR4MHrS=s128-c0x00000000-cc-rp-mo"
-          }
-        },
-        {
-          "rating": 5,
-          "text": "Miele ECCEZIONALE!",
-          "textLanguageCode": "it",
-          "originalText": "Miele ECCEZIONALE!",
-          "originalLanguageCode": "it",
-          "translated": false,
-          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xWV1IxbHdXVFZRVERsRFpVZHZTbEo2YTNCcVEzYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
-          "authorAttribution": {
-            "displayName": "MARINA MARCORA",
-            "uri": "https://www.google.com/maps/contrib/100336240814772861561/reviews",
-            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjUpm3fCJ4XpvM0ZGvyCnYDC7m5Ax65F5t8JmyROezwGrcAm4drGfw=s128-c0x00000000-cc-rp-mo"
           }
         }
       ]
