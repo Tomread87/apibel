@@ -1,8 +1,8 @@
 {
   "source": "Google Places API (New)",
   "placeId": "ChIJWVfiXABzhkcRh_osv744VoU",
-  "fetchedAt": "2026-12-08T17:34:53Z",
-  "expiresAt": "2026-12-08T18:34:53Z",
+  "fetchedAt": "2026-12-09T19:53:22Z",
+  "expiresAt": "2026-12-09T20:53:22Z",
   "rating": 5,
   "userRatingCount": 10,
   "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -66,16 +66,16 @@
     },
     {
       "rating": 5,
-      "text": "Miele al castagno buonissimo!!!",
+      "text": "Prodotto eccellente....miele d’amare!!! Continuate così! Bravi",
       "textLanguageCode": "it",
-      "originalText": "Miele al castagno buonissimo!!!",
+      "originalText": "Prodotto eccellente....miele d’amare!!! Continuate così! Bravi",
       "originalLanguageCode": "it",
       "translated": false,
-      "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5aGFGZEZObTF3ZGw4MmNpMUZkazQyU1VKUFFYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+      "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKYU5uRmhUMmRKV1VWSk9IcEliRkZOVjNCcGVWRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
       "authorAttribution": {
-        "displayName": "Remi Luisier",
-        "uri": "https://www.google.com/maps/contrib/116350800722414701146/reviews",
-        "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjWUMA3yr5BVhhwNxqtWMKFpUCVQ4uXJsOuqnhOUIZ4IuKR4MHrS=s128-c0x00000000-cc-rp-mo"
+        "displayName": "Maria Enrica Brusaferro Girelli",
+        "uri": "https://www.google.com/maps/contrib/111230992461561320101/reviews",
+        "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocIZIOqT-3-o7SsMYCqAagjyy5S2c012E-sin_qbW5c3zKR6Gw=s128-c0x00000000-cc-rp-mo"
       }
     }
   ],
@@ -144,16 +144,16 @@
         },
         {
           "rating": 5,
-          "text": "Miele al castagno buonissimo!!!",
+          "text": "Prodotto eccellente....miele d’amare!!! Continuate così! Bravi",
           "textLanguageCode": "it",
-          "originalText": "Miele al castagno buonissimo!!!",
+          "originalText": "Prodotto eccellente....miele d’amare!!! Continuate così! Bravi",
           "originalLanguageCode": "it",
           "translated": false,
-          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5aGFGZEZObTF3ZGw4MmNpMUZkazQyU1VKUFFYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKYU5uRmhUMmRKV1VWSk9IcEliRkZOVjNCcGVWRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
           "authorAttribution": {
-            "displayName": "Remi Luisier",
-            "uri": "https://www.google.com/maps/contrib/116350800722414701146/reviews",
-            "photoURI": "https://lh3.googleusercontent.com/a-/ALV-UjWUMA3yr5BVhhwNxqtWMKFpUCVQ4uXJsOuqnhOUIZ4IuKR4MHrS=s128-c0x00000000-cc-rp-mo"
+            "displayName": "Maria Enrica Brusaferro Girelli",
+            "uri": "https://www.google.com/maps/contrib/111230992461561320101/reviews",
+            "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocIZIOqT-3-o7SsMYCqAagjyy5S2c012E-sin_qbW5c3zKR6Gw=s128-c0x00000000-cc-rp-mo"
           }
         }
       ]
