@@ -1,8 +1,8 @@
 {
   "source": "Google Places API (New)",
   "placeId": "ChIJWVfiXABzhkcRh_osv744VoU",
-  "fetchedAt": "2026-12-10T21:52:55Z",
-  "expiresAt": "2026-12-10T22:52:55Z",
+  "fetchedAt": "2026-12-11T22:47:05Z",
+  "expiresAt": "2026-12-11T23:47:05Z",
   "rating": 5,
   "userRatingCount": 10,
   "googleMapsURI": "https://maps.google.com/?cid=9607929246943869575&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
@@ -52,20 +52,6 @@
     },
     {
       "rating": 5,
-      "text": "Prodotto eccellente....il Castiglio da urlo!!! Continuate così! Bravi",
-      "textLanguageCode": "it",
-      "originalText": "Prodotto eccellente....il Castiglio da urlo!!! Continuate così! Bravi",
-      "originalLanguageCode": "it",
-      "translated": false,
-      "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pKVWJtMUVMV2xSVjJ3NVEycG5RMjFtVFRoM2FYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
-      "authorAttribution": {
-        "displayName": "Giuseppe Roda",
-        "uri": "https://www.google.com/maps/contrib/100355670169513740548/reviews",
-        "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJGNq23K5mKDbmE3KnIug0vr7tAoGFQdCcrSO9Cu5KTnwYRjQ=s128-c0x00000000-cc-rp-mo"
-      }
-    },
-    {
-      "rating": 5,
       "text": "Prodotto eccellente....miele d’amare!!! Continuate così! Bravi",
       "textLanguageCode": "it",
       "originalText": "Prodotto eccellente....miele d’amare!!! Continuate così! Bravi",
@@ -76,6 +62,20 @@
         "displayName": "Maria Enrica Brusaferro Girelli",
         "uri": "https://www.google.com/maps/contrib/111230992461561320101/reviews",
         "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocIZIOqT-3-o7SsMYCqAagjyy5S2c012E-sin_qbW5c3zKR6Gw=s128-c0x00000000-cc-rp-mo"
+      }
+    },
+    {
+      "rating": 5,
+      "text": "Prodotto eccellente....il Castiglio da urlo!!! Continuate così! Bravi",
+      "textLanguageCode": "it",
+      "originalText": "Prodotto eccellente....il Castiglio da urlo!!! Continuate così! Bravi",
+      "originalLanguageCode": "it",
+      "translated": false,
+      "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pKVWJtMUVMV2xSVjJ3NVEycG5RMjFtVFRoM2FYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+      "authorAttribution": {
+        "displayName": "Giuseppe Roda",
+        "uri": "https://www.google.com/maps/contrib/100355670169513740548/reviews",
+        "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJGNq23K5mKDbmE3KnIug0vr7tAoGFQdCcrSO9Cu5KTnwYRjQ=s128-c0x00000000-cc-rp-mo"
       }
     }
   ],
@@ -130,20 +130,6 @@
         },
         {
           "rating": 5,
-          "text": "Prodotto eccellente....il Castiglio da urlo!!! Continuate così! Bravi",
-          "textLanguageCode": "it",
-          "originalText": "Prodotto eccellente....il Castiglio da urlo!!! Continuate così! Bravi",
-          "originalLanguageCode": "it",
-          "translated": false,
-          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pKVWJtMUVMV2xSVjJ3NVEycG5RMjFtVFRoM2FYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
-          "authorAttribution": {
-            "displayName": "Giuseppe Roda",
-            "uri": "https://www.google.com/maps/contrib/100355670169513740548/reviews",
-            "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJGNq23K5mKDbmE3KnIug0vr7tAoGFQdCcrSO9Cu5KTnwYRjQ=s128-c0x00000000-cc-rp-mo"
-          }
-        },
-        {
-          "rating": 5,
           "text": "Prodotto eccellente....miele d’amare!!! Continuate così! Bravi",
           "textLanguageCode": "it",
           "originalText": "Prodotto eccellente....miele d’amare!!! Continuate così! Bravi",
@@ -154,6 +140,20 @@
             "displayName": "Maria Enrica Brusaferro Girelli",
             "uri": "https://www.google.com/maps/contrib/111230992461561320101/reviews",
             "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocIZIOqT-3-o7SsMYCqAagjyy5S2c012E-sin_qbW5c3zKR6Gw=s128-c0x00000000-cc-rp-mo"
+          }
+        },
+        {
+          "rating": 5,
+          "text": "Prodotto eccellente....il Castiglio da urlo!!! Continuate così! Bravi",
+          "textLanguageCode": "it",
+          "originalText": "Prodotto eccellente....il Castiglio da urlo!!! Continuate così! Bravi",
+          "originalLanguageCode": "it",
+          "translated": false,
+          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pKVWJtMUVMV2xSVjJ3NVEycG5RMjFtVFRoM2FYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+          "authorAttribution": {
+            "displayName": "Giuseppe Roda",
+            "uri": "https://www.google.com/maps/contrib/100355670169513740548/reviews",
+            "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJGNq23K5mKDbmE3KnIug0vr7tAoGFQdCcrSO9Cu5KTnwYRjQ=s128-c0x00000000-cc-rp-mo"
           }
         }
       ]
@@ -300,16 +300,16 @@
         },
         {
           "rating": 5,
-          "text": "Ausgezeichnetes Produkt...der Castiglio ist fantastisch!!! Weiter so! Gut gemacht!",
+          "text": "Ausgezeichnetes Produkt...einfach himmlisch! Weiter so! Hervorragend!",
           "textLanguageCode": "de",
-          "originalText": "Prodotto eccellente....il Castiglio da urlo!!! Continuate così! Bravi",
+          "originalText": "Prodotto eccellente....miele d’amare!!! Continuate così! Bravi",
           "originalLanguageCode": "it",
           "translated": true,
-          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pKVWJtMUVMV2xSVjJ3NVEycG5RMjFtVFRoM2FYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKYU5uRmhUMmRKV1VWSk9IcEliRkZOVjNCcGVWRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
           "authorAttribution": {
-            "displayName": "Giuseppe Roda",
-            "uri": "https://www.google.com/maps/contrib/100355670169513740548/reviews",
-            "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJGNq23K5mKDbmE3KnIug0vr7tAoGFQdCcrSO9Cu5KTnwYRjQ=s128-c0x00000000-cc-rp-mo"
+            "displayName": "Maria Enrica Brusaferro Girelli",
+            "uri": "https://www.google.com/maps/contrib/111230992461561320101/reviews",
+            "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocIZIOqT-3-o7SsMYCqAagjyy5S2c012E-sin_qbW5c3zKR6Gw=s128-c0x00000000-cc-rp-mo"
           }
         }
       ]
@@ -378,16 +378,16 @@
         },
         {
           "rating": 5,
-          "text": "Excellent produit… le Castiglio est incroyable ! Continuez comme ça ! Bravo !",
+          "text": "Excellent produit… un vrai régal ! Continuez comme ça ! Bravo !",
           "textLanguageCode": "fr",
-          "originalText": "Prodotto eccellente....il Castiglio da urlo!!! Continuate così! Bravi",
+          "originalText": "Prodotto eccellente....miele d’amare!!! Continuate così! Bravi",
           "originalLanguageCode": "it",
           "translated": true,
-          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pKVWJtMUVMV2xSVjJ3NVEycG5RMjFtVFRoM2FYYxAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
+          "googleMapsURI": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKYU5uRmhUMmRKV1VWSk9IcEliRkZOVjNCcGVWRRAB!2m1!1s0x478673005ce25759:0x855638bebf2cfa87",
           "authorAttribution": {
-            "displayName": "Giuseppe Roda",
-            "uri": "https://www.google.com/maps/contrib/100355670169513740548/reviews",
-            "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocJGNq23K5mKDbmE3KnIug0vr7tAoGFQdCcrSO9Cu5KTnwYRjQ=s128-c0x00000000-cc-rp-mo"
+            "displayName": "Maria Enrica Brusaferro Girelli",
+            "uri": "https://www.google.com/maps/contrib/111230992461561320101/reviews",
+            "photoURI": "https://lh3.googleusercontent.com/a/ACg8ocIZIOqT-3-o7SsMYCqAagjyy5S2c012E-sin_qbW5c3zKR6Gw=s128-c0x00000000-cc-rp-mo"
           }
         }
       ]
